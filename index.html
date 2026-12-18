@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="인풋 대비 아웃풋을 추구하는 백엔드 개발자 포트폴리오입니다. 프로그래머스 DB 시스템 구축 프로젝트를 문제, 해결, 성과, 회고 순으로 정리했습니다.">
+  <meta name="theme-color" content="#f5f3ee">
+  <title>백엔드 개발자 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#projects">프로젝트 섹션으로 바로가기</a>
+
+  <!-- ==================== Header ==================== -->
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Backend <span>Portfolio</span></span>
+        <span class="sr-only">맨 위로</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 섹션">
+        <a class="nav-link" href="#about"><span class="nav-num" aria-hidden="true">01</span>소개</a>
+        <a class="nav-link" href="#projects"><span class="nav-num" aria-hidden="true">02</span>프로젝트</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== Intro ==================== -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Backend Developer
+          </p>
+          <p class="hero-hello">안녕하세요. 저는</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hl-word">인풋 대비 아웃풋</span>을<br>
+            추구하는 <span class="accent">백엔드</span><br>
+            <span class="accent">개발자</span>입니다.
+          </h1>
+          <p class="hero-desc">
+            DB 설계부터 시스템 구축까지, 병목의 원인을 찾고 구조를 바꿔 더 나은 결과를 만듭니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#projects">
+              <span>프로젝트 보기</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14"/>
+                  <path d="m6 13 6 6 6-6"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bento summary: same facts as the project section below -->
+        <div class="hero-bento">
+          <a class="pv-tile pv-case" href="#projects">
+            <div class="pv-case-top">
+              <span class="pv-label pv-label--lime"><span class="pv-pulse" aria-hidden="true"></span>Featured Project</span>
+              <span class="pv-case-index">01 / 01</span>
+            </div>
+            <div class="pv-case-head">
+              <p class="pv-case-title">프로그래머스 DB 시스템 구축</p>
+              <span class="pv-case-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7"/>
+                  <path d="M8 7h9v9"/>
+                </svg>
+              </span>
+            </div>
+            <div class="pv-flow">
+              <div class="pv-flow-col">
+                <span class="pv-flow-label">Input</span>
+                <strong class="pv-flow-main">DB 시스템 미구축</strong>
+                <span class="pv-flow-sub">쓰기·읽기 한곳 집중<br class="br-mobile"> → 부하 급증</span>
+              </div>
+              <span class="pv-flow-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"/>
+                  <path d="m13 6 6 6-6 6"/>
+                </svg>
+              </span>
+              <div class="pv-flow-col pv-flow-col--out">
+                <span class="pv-flow-label">Output</span>
+                <strong class="pv-flow-main">MySQL <span class="nowrap">Master–Slave</span></strong>
+                <span class="pv-flow-sub">전사 시스템 구축<br class="br-mobile"> · 중앙집중화</span>
+              </div>
+            </div>
+            <span class="sr-only">대표 프로젝트 자세히 보기</span>
+          </a>
+
+          <div class="pv-tile pv-stack">
+            <span class="pv-label">Stack</span>
+            <p class="pv-stack-value">
+              <span>Java</span>
+              <span class="pv-sep" aria-hidden="true">·</span>
+              <span>MySQL</span>
+            </p>
+            <span class="pv-caption">Backend &amp; Database</span>
+          </div>
+
+          <div class="pv-tile pv-role">
+            <span class="pv-label">Role</span>
+            <p class="pv-role-value">팀원 <span aria-hidden="true">·</span> 백엔드<br class="br-mobile"> 개발 담당</p>
+            <span class="pv-caption">Team Project</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Projects ==================== -->
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <p class="section-eyebrow"><span class="eyebrow-box">02</span>Projects</p>
+            <h2 class="section-title" id="projects-title">프로젝트</h2>
+          </div>
+          <div class="section-aside">
+            <p class="section-desc">문제를 발견하고 구조를 바꿔 해결한 경험을 담았습니다.</p>
+            <p class="section-meta"><span>Selected Work</span><span aria-hidden="true">—</span><span>01 / 01</span></p>
+          </div>
+        </div>
+
+        <article class="case-study" aria-labelledby="project-title">
+          <!-- Project overview + meta (top of the case study) -->
+          <header class="case-head reveal">
+            <div class="case-head-main">
+              <p class="case-kicker">
+                <span class="case-no">01</span>
+                <span>Database System</span>
+              </p>
+              <h3 class="case-title" id="project-title">
+                프로그래머스 <span class="hl">DB 시스템</span> 구축
+              </h3>
+              <p class="case-summary">
+                <span class="summary-label">한 줄 요약</span>DB 시스템이 구축되어 있지 않은 상황에서 MySQL 기반 Master–Slave 구조를 적용하고, 전사 시스템으로 구축해 기존 서비스와 연동함으로써 DB 시스템을 중앙집중화했습니다.
+              </p>
+            </div>
+
+            <dl class="case-meta">
+              <div class="meta-row">
+                <dt>맡은 역할</dt>
+                <dd>팀원 <span class="meta-sep" aria-hidden="true">·</span> 백엔드 개발 담당</dd>
+              </div>
+              <div class="meta-row">
+                <dt>기술 스택</dt>
+                <dd>
+                  <ul class="tag-list">
+                    <li class="tag tag--java">Java</li>
+                    <li class="tag tag--mysql">MySQL</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="meta-row">
+                <dt>핵심 키워드</dt>
+                <dd>
+                  <ul class="keyword-list">
+                    <li><span aria-hidden="true">#</span>Master–Slave</li>
+                    <li><span aria-hidden="true">#</span>중앙집중화</li>
+                    <li><span aria-hidden="true">#</span>DB 설계</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </header>
+
+          <!-- Problem -> Solution -> Result -> Retrospective (bento grid) -->
+          <div class="case-grid">
+            <!-- 01 Troubleshooting -->
+            <article class="tile tile-problem reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">01</span>트러블 슈팅</span>
+                <span class="tile-chip tile-chip--problem">Problem</span>
+              </header>
+              <h4 class="tile-title">
+                쓰기와 읽기가 한곳에 집중,<br>
+                <span class="txt-problem">부하 급증</span>
+              </h4>
+              <p class="tile-desc">
+                기존에는 Master–Slave 구조가 아니어서 쓰기와 읽기가 한곳에서 이루어졌고, 그로 인해 부하가 급증했습니다.
+              </p>
+              <div class="before-visual" aria-hidden="true">
+                <div class="before-tags">
+                  <span class="before-tag">쓰기</span>
+                  <span class="before-tag">읽기</span>
+                </div>
+                <svg class="before-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"/>
+                  <path d="m13 6 6 6-6 6"/>
+                </svg>
+                <div class="db-node">
+                  <svg class="db-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                    <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+                    <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                  </svg>
+                  <strong>DB</strong>
+                  <span>한곳 집중</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 Description / Solution -->
+            <article class="tile tile-solution reveal" style="--delay: 90ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">02</span>설명 · 해결</span>
+                <span class="tile-chip tile-chip--glass">Solution</span>
+              </header>
+              <h4 class="tile-title">
+                MySQL 기반<br>
+                <span class="txt-lime">Master–Slave 구조</span> 적용
+              </h4>
+              <p class="tile-desc">
+                DB 시스템이 구축되어 있지 않은 상황에서, MySQL을 기반으로 Master–Slave 구조를 적용했습니다.
+              </p>
+              <div class="arch" aria-hidden="true">
+                <div class="arch-head">
+                  <span>Database Architecture</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="arch-body">
+                  <div class="arch-node arch-node--master">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                      <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+                      <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                    </svg>
+                    <span class="arch-text">
+                      <strong class="arch-role">Master</strong>
+                      <span class="arch-sub">MySQL</span>
+                    </span>
+                  </div>
+                  <div class="arch-link">
+                    <span class="arch-pulse"></span>
+                  </div>
+                  <div class="arch-node arch-node--slave">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                      <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+                      <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                    </svg>
+                    <span class="arch-text">
+                      <strong class="arch-role">Slave</strong>
+                      <span class="arch-sub">MySQL</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 Result -->
+            <article class="tile tile-result reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">03</span>성과</span>
+                <span class="tile-chip tile-chip--lime">Result</span>
+              </header>
+              <h4 class="tile-title">
+                전사 시스템 구축,<br>
+                기존 서비스와 연동해<br>
+                <span class="txt-lime">중앙집중화</span>
+              </h4>
+              <p class="tile-desc">
+                전사 시스템으로 구축해 기존에 있던 서비스와 연동했습니다. DB 시스템을 <strong>중앙집중화</strong>한 것이 이 프로젝트의 성과입니다.
+              </p>
+            </article>
+
+            <!-- 04 Retrospective -->
+            <article class="tile tile-retro reveal" style="--delay: 90ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">04</span>회고</span>
+                <span class="tile-chip tile-chip--soft">Retrospective</span>
+              </header>
+              <blockquote class="retro-quote">
+                <svg class="quote-icon" viewBox="0 0 34 26" fill="currentColor" aria-hidden="true">
+                  <path d="M0 26V15.8C0 6.9 4.7 1.5 13.2 0l1.2 4.1C9.4 5.4 6.8 8 6.5 11.4H14V26H0Zm20 0V15.8C20 6.9 24.7 1.5 33.2 0l.8 4.1c-5 1.3-7.6 3.9-7.9 7.3H34V26H20Z"/>
+                </svg>
+                <p>
+                  백엔드 개발은 단순히 프레임워크로 구축하는 것이 아니라, <mark>DB 설계</mark>도 함께 필요하다는 점을 배웠습니다.
+                </p>
+              </blockquote>
+              <p class="retro-foot">Lesson learned</p>
+            </article>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== Footer ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <div>
+            <p class="footer-title">Backend Portfolio</p>
+            <p class="footer-note">인풋 대비 아웃풋을 고민하는 백엔드 개발자입니다.</p>
+          </div>
+        </div>
+        <a class="footer-top" href="#top">
+          <span>맨 위로</span>
+          <span class="footer-top-icon" aria-hidden="true">↑</span>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Backend Developer Portfolio</p>
+        <p>Input → Output</p>
+      </div>
+      <!-- TODO: GitHub, 이메일, 기술 블로그 링크를 준비했다면 footer-bottom에 추가하면 좋습니다. -->
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.querySelector('.site-header');
+      var onScroll = function () {
+        header.classList.toggle('is-scrolled', window.scrollY > 8);
+      };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      var reveals = document.querySelectorAll('.reveal');
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!('IntersectionObserver' in window) || reduceMotion) {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+
+      var observer = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+      reveals.forEach(function (el) { observer.observe(el); });
+    })();
+  </script>
+</body>
+</html>
