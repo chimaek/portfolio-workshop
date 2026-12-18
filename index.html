@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="인풋 대비 아웃풋을 추구하는 백엔드 개발자 포트폴리오입니다. 프로그래머스 DB 시스템 구축 프로젝트를 문제, 해결, 성과, 회고 순으로 정리했습니다.">
+  <meta name="description" content="인풋 대비 아웃풋을 추구하는 백엔드 개발자 포트폴리오입니다. 프로그래머스 DB 시스템 구축과 DBunny VS Code 확장 프로젝트를 문제, 해결, 성과, 회고 순으로 정리했습니다.">
   <meta name="theme-color" content="#f5f3ee">
   <title>백엔드 개발자 포트폴리오</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,7 +68,7 @@
           <a class="pv-tile pv-case" href="#projects">
             <div class="pv-case-top">
               <span class="pv-label pv-label--lime"><span class="pv-pulse" aria-hidden="true"></span>Featured Project</span>
-              <span class="pv-case-index">01 / 01</span>
+              <span class="pv-case-index">01 / 02</span>
             </div>
             <div class="pv-case-head">
               <p class="pv-case-title">프로그래머스 DB 시스템 구축</p>
@@ -129,11 +129,11 @@
           </div>
           <div class="section-aside">
             <p class="section-desc">문제를 발견하고 구조를 바꿔 해결한 경험을 담았습니다.</p>
-            <p class="section-meta"><span>Selected Work</span><span aria-hidden="true">—</span><span>01 / 01</span></p>
+            <p class="section-meta"><span>Selected Work</span><span aria-hidden="true">—</span><span>02 Projects</span></p>
           </div>
         </div>
 
-        <article class="case-study" aria-labelledby="project-title">
+        <article class="case-study" id="project-pgs" aria-labelledby="project-title">
           <!-- Project overview + meta (top of the case study) -->
           <header class="case-head reveal">
             <div class="case-head-main">
@@ -174,9 +174,37 @@
                 </dd>
               </div>
             </dl>
+
+            <!-- Compact preview shown in the collapsed card + toggle button -->
+            <div class="case-brief">
+              <ul class="brief-list" aria-label="프로젝트 핵심 요약">
+                <li class="brief-item">
+                  <span class="brief-tag brief-tag--problem">Problem</span>
+                  <span class="brief-text">쓰기·읽기 한곳 집중 → 부하 급증</span>
+                </li>
+                <li class="brief-item">
+                  <span class="brief-tag brief-tag--solution">Solution</span>
+                  <span class="brief-text">MySQL Master–Slave 구조 적용</span>
+                </li>
+                <li class="brief-item">
+                  <span class="brief-tag brief-tag--result">Result</span>
+                  <span class="brief-text">전사 시스템 구축 · 중앙집중화</span>
+                </li>
+              </ul>
+              <button class="case-toggle" type="button" aria-expanded="false" aria-controls="project-pgs-details">
+                <span class="sr-only">프로그래머스 DB 시스템 구축 </span>
+                <span class="case-toggle-label">자세히 보기</span>
+                <span class="case-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
           </header>
 
-          <!-- Problem -> Solution -> Result -> Retrospective (bento grid) -->
+          <!-- Expandable details: Problem -> Solution -> Result -> Retrospective (bento grid) -->
+          <div class="case-details" id="project-pgs-details">
           <div class="case-grid">
             <!-- 01 Troubleshooting -->
             <article class="tile tile-problem reveal" style="--delay: 0ms">
@@ -293,6 +321,394 @@
               <p class="retro-foot">Lesson learned</p>
             </article>
           </div>
+          </div>
+        </article>
+
+        <!-- ==================== Project 02: DBunny ==================== -->
+        <article class="case-study case-study--dbunny" id="project-dbunny" aria-labelledby="project-dbunny-title">
+          <!-- Project overview + meta -->
+          <header class="case-head reveal">
+            <div class="case-head-main">
+              <p class="case-kicker">
+                <span class="case-no">02</span>
+                <span>VS Code Extension</span>
+                <span class="case-kicker-sep" aria-hidden="true">·</span>
+                <span>2026</span>
+              </p>
+              <h3 class="case-title case-title--long" id="project-dbunny-title">
+                <span class="hl">DBunny</span> - VS Code Database Extension
+              </h3>
+              <p class="case-summary">
+                <span class="summary-label">한 줄 요약</span>Provider Pattern으로 5종 DB 드라이버를 추상화해, VS Code 안에서 통합 관리·쿼리 실행·SSH 원격 접속까지 가능한 확장 프로그램입니다.
+              </p>
+            </div>
+
+            <dl class="case-meta">
+              <div class="meta-row">
+                <dt>맡은 역할</dt>
+                <dd>1인 개발 <span class="meta-sep" aria-hidden="true">·</span> 2026</dd>
+              </div>
+              <div class="meta-row">
+                <dt>기술 스택</dt>
+                <dd>
+                  <ul class="tag-list">
+                    <li class="tag tag--blue">TypeScript</li>
+                    <li class="tag tag--blue">VS Code Extension API</li>
+                    <li class="tag tag--green">Node.js</li>
+                    <li class="tag tag--gray">mysql2</li>
+                    <li class="tag tag--gray">pg</li>
+                    <li class="tag tag--gray">mongodb</li>
+                    <li class="tag tag--gray">redis</li>
+                    <li class="tag tag--gray">ssh2</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="meta-row">
+                <dt>핵심 키워드</dt>
+                <dd>
+                  <ul class="keyword-list">
+                    <li><span aria-hidden="true">#</span>Provider Pattern</li>
+                    <li><span aria-hidden="true">#</span>SSH 터널링</li>
+                    <li><span aria-hidden="true">#</span>통합 테스트</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+
+            <!-- Compact preview shown in the collapsed card + toggle button -->
+            <div class="case-brief">
+              <ul class="brief-list" aria-label="프로젝트 핵심 요약">
+                <li class="brief-item">
+                  <span class="brief-tag brief-tag--problem">Problem</span>
+                  <span class="brief-text">DB마다 다른 도구를 따로 실행</span>
+                </li>
+                <li class="brief-item">
+                  <span class="brief-tag brief-tag--solution">Solution</span>
+                  <span class="brief-text">Provider Pattern으로 5종 DB 통합</span>
+                </li>
+                <li class="brief-item">
+                  <span class="brief-tag brief-tag--result">Result</span>
+                  <span class="brief-text">SSH 터널링 · DB별 통합 테스트</span>
+                </li>
+              </ul>
+              <button class="case-toggle" type="button" aria-expanded="false" aria-controls="project-dbunny-details">
+                <span class="sr-only">DBunny </span>
+                <span class="case-toggle-label">자세히 보기</span>
+                <span class="case-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Expandable details: Preview -> Problem -> Solution -> Tech highlights -> Features -> Challenge -> Result -> Lessons -->
+          <div class="case-details" id="project-dbunny-details">
+          <div class="case-grid">
+            <!-- 01 Preview: VS Code Marketplace listing -->
+            <article class="tile tile-media reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">01</span>프로젝트 미리보기</span>
+                <span class="tile-chip tile-chip--soft">VS Code Marketplace</span>
+              </header>
+              <div class="showcase-layout">
+                <figure class="showcase-frame">
+                  <div class="showcase-bar" aria-hidden="true">
+                    <span class="showcase-dots"><span></span><span></span><span></span></span>
+                    <span class="showcase-address">VS Code Marketplace / DBunny</span>
+                    <span class="showcase-live"><span class="showcase-live-dot"></span>Published</span>
+                  </div>
+                  <!-- Framed with CSS crop: the account bar at the top of the screenshot stays hidden. -->
+                  <a class="showcase-shot-link" href="https://marketplace.visualstudio.com/items?itemName=chimaek.dbunny" target="_blank" rel="noopener noreferrer" aria-label="VS Code Marketplace에서 DBunny 확장 페이지 열기 (새 창)">
+                    <span class="showcase-shot">
+                      <img src="images/img.png" width="1360" height="1081" loading="lazy" decoding="async" alt="VS Code Marketplace에 등록된 DBunny 확장 페이지. 확장 소개와 실제 데이터베이스 연결 화면이 보입니다.">
+                    </span>
+                  </a>
+                </figure>
+
+                <div class="showcase-info">
+                  <p class="showcase-kicker">Live on Marketplace</p>
+                  <h4 class="showcase-title">VS Code Marketplace에<br>배포된 DBunny</h4>
+                  <p class="showcase-desc">확장 소개와 실제 데이터베이스 연결 화면을 한눈에 확인할 수 있습니다.</p>
+                  <ul class="showcase-facts">
+                    <li>
+                      <span>Marketplace</span>
+                      <a href="https://marketplace.visualstudio.com/items?itemName=chimaek.dbunny" target="_blank" rel="noopener noreferrer">
+                        <strong>chimaek.dbunny</strong>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7"/>
+                          <path d="M8 7h9v9"/>
+                        </svg>
+                        <span class="sr-only"> Marketplace에서 열기 (새 창)</span>
+                      </a>
+                    </li>
+                    <li>
+                      <span>Version</span>
+                      <strong>1.8.1</strong>
+                    </li>
+                    <li>
+                      <span>GitHub</span>
+                      <a href="https://github.com/chimaek/dbunny" target="_blank" rel="noopener noreferrer">
+                        <strong>chimaek/dbunny</strong>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 17 17 7"/>
+                          <path d="M8 7h9v9"/>
+                        </svg>
+                        <span class="sr-only"> GitHub에서 열기 (새 창)</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 Problem -->
+            <article class="tile tile-problem reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">02</span>트러블 슈팅</span>
+                <span class="tile-chip tile-chip--problem">Problem</span>
+              </header>
+              <h4 class="tile-title">
+                DB마다 다른 도구,<br>
+                VS Code를 <span class="txt-problem">떠나야 했다</span>
+              </h4>
+              <p class="tile-desc">
+                개발 중에 여러 DB 클라이언트를 오가는 일이 번거로웠습니다. MySQL, PostgreSQL, Redis, MongoDB 등 DB마다 다른 도구를 띄우는 대신, VS Code 안에서 모두 관리하고 싶었습니다.
+              </p>
+              <div class="before-visual" aria-hidden="true">
+                <div class="before-tags">
+                  <span class="before-tag">MySQL</span>
+                  <span class="before-tag">PostgreSQL</span>
+                  <span class="before-tag">Redis</span>
+                </div>
+                <svg class="before-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"/>
+                  <path d="m13 6 6 6-6 6"/>
+                </svg>
+                <div class="db-node">
+                  <svg class="db-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                    <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+                    <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                  </svg>
+                  <strong>5종 DB</strong>
+                  <span>도구 분산</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 Description / Solution -->
+            <article class="tile tile-solution reveal" style="--delay: 90ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">03</span>설명 · 해결</span>
+                <span class="tile-chip tile-chip--glass">Solution</span>
+              </header>
+              <h4 class="tile-title">
+                Provider Pattern으로<br>
+                <span class="txt-lime">5종 DB</span>를 하나의 UI로
+              </h4>
+              <p class="tile-desc">
+                각 DB 드라이버를 <strong>IDBProvider</strong> 공통 인터페이스로 추상화했습니다. MySQL, PostgreSQL, SQLite, MongoDB, Redis 5종을 하나의 UI에서 관리하고, SSH 터널링으로 원격 DB에도 접속할 수 있습니다.
+              </p>
+              <div class="arch arch--provider" aria-hidden="true">
+                <div class="arch-head">
+                  <span>Provider Architecture</span>
+                  <span>TypeScript</span>
+                </div>
+                <div class="provider-top">
+                  <strong>VS Code Extension</strong>
+                  <span>TreeView · Webview</span>
+                </div>
+                <div class="provider-bridge"><span class="provider-pill">IDBProvider</span></div>
+                <div class="provider-drivers">
+                  <span>MySQL</span>
+                  <span>PostgreSQL</span>
+                  <span>SQLite</span>
+                  <span>MongoDB</span>
+                  <span>Redis</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 Tech highlights -->
+            <article class="tile tech-strip reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">04</span>기술 하이라이트</span>
+                <span class="tile-chip tile-chip--soft">Tech Highlights</span>
+              </header>
+              <div class="tech-grid">
+                <div class="tech-item">
+                  <span class="tech-num">01</span>
+                  <h4 class="tech-title">Provider Pattern</h4>
+                  <p>
+                    IDBProvider로 연결·쿼리·종료 같은 공통 동작을 강제하고, Redis 키 조회나 MongoDB 컬렉션 스캔 같은 특수 기능은 선택적 메서드로 분리했습니다. 새 DB는 <strong>Provider 하나만 구현</strong>하면 됩니다.
+                  </p>
+                </div>
+                <div class="tech-item">
+                  <span class="tech-num">02</span>
+                  <h4 class="tech-title">VS Code Extension API</h4>
+                  <p>
+                    TreeView와 Webview로 IDE 네이티브 UI를 구현하고, Extension API의 비동기 제약은 Node.js Promise로 풀었습니다. 접속 정보는 <strong>SecretStorage</strong>에 안전하게 저장합니다.
+                  </p>
+                </div>
+                <div class="tech-item">
+                  <span class="tech-num">03</span>
+                  <h4 class="tech-title">5종 드라이버 차이 극복</h4>
+                  <p>
+                    DB마다 연결 방식·쿼리 인터페이스·에러 처리가 달라, <strong>DB별 통합 테스트 스위트</strong>를 구축해 리팩토링과 드라이버 업데이트 시 회귀를 방지했습니다.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05 Features -->
+            <article class="tile tile-features reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">05</span>주요 기능</span>
+                <span class="tile-chip tile-chip--soft">Features</span>
+              </header>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                      <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+                      <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                    </svg>
+                  </span>
+                  <div class="feature-text">
+                    <h4 class="feature-title">5종 DB 통합 관리</h4>
+                    <p>MySQL, PostgreSQL, SQLite, MongoDB, Redis를 단일 인터페이스로</p>
+                  </div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 5v14"/>
+                      <path d="M5 9h5"/>
+                      <path d="M5 15h5"/>
+                      <rect x="10" y="6" width="9" height="6" rx="1.5"/>
+                      <rect x="10" y="12" width="9" height="6" rx="1.5"/>
+                    </svg>
+                  </span>
+                  <div class="feature-text">
+                    <h4 class="feature-title">계층형 TreeView</h4>
+                    <p>DB → 스키마 → 테이블 구조를 트리로 시각화</p>
+                  </div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="16" rx="3"/>
+                      <path d="m7 9 3 3-3 3"/>
+                      <path d="M13 15h4"/>
+                    </svg>
+                  </span>
+                  <div class="feature-text">
+                    <h4 class="feature-title">SSH 터널링</h4>
+                    <p>ssh2로 로컬 포트 포워딩을 구현해 원격 DB에 안전하게 접속하고, 실패 시 자동 재시도</p>
+                  </div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m8 8-4 4 4 4"/>
+                      <path d="m16 8 4 4-4 4"/>
+                      <path d="m13.5 6-3 12"/>
+                    </svg>
+                  </span>
+                  <div class="feature-text">
+                    <h4 class="feature-title">쿼리 에디터</h4>
+                    <p>Monaco Editor 기반, 실행 결과를 인라인 테이블로 표시</p>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <!-- 06 Challenge -->
+            <article class="tile tile-challenge reveal" style="--delay: 90ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">06</span>도전 과제</span>
+                <span class="tile-chip tile-chip--problem">Challenge</span>
+              </header>
+              <h4 class="tile-title">
+                완벽한 추상화보다<br>
+                <span class="txt-accent">최소 공통 인터페이스</span>
+              </h4>
+              <div class="challenge-steps">
+                <div class="challenge-step">
+                  <span class="step-tag step-tag--cause">원인</span>
+                  <p>MySQL의 mysql2, PostgreSQL의 pg, MongoDB의 mongodb 등 각 드라이버의 철학과 API 디자인이 달라, 연결 방식·쿼리 인터페이스·에러 처리가 모두 달랐습니다.</p>
+                </div>
+                <div class="challenge-step">
+                  <span class="step-tag step-tag--solve">해결</span>
+                  <p>공통 기능을 <strong>IDBProvider</strong>로 정의하고 DB별 어댑터에서 차이를 흡수했습니다. 특수 기능은 선택적 메서드로 분리해 인터페이스 오염을 막았습니다.</p>
+                </div>
+              </div>
+              <blockquote class="challenge-quote">
+                <p>“다양한 외부 API를 통합할 때는 <strong>최소 공통 인터페이스</strong>를 먼저 잡고, 특수 기능은 별도로 빼는 것이 맞습니다. 처음부터 완벽한 추상화를 만들려고 하면 오히려 복잡해집니다.”</p>
+              </blockquote>
+            </article>
+
+            <!-- 07 Result -->
+            <article class="tile tile-result reveal" style="--delay: 0ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">07</span>주요 성과</span>
+                <span class="tile-chip tile-chip--lime">Result</span>
+              </header>
+              <h4 class="tile-title">
+                5종 DB 통합,<br>
+                <span class="txt-lime">Provider</span> 하나로 확장
+              </h4>
+              <ul class="outcome-list">
+                <li class="outcome-row">
+                  <strong class="outcome-name">DB 지원</strong>
+                  <div class="outcome-detail">
+                    <p>MySQL, PostgreSQL, SQLite, MongoDB, Redis 5종 통합</p>
+                    <span>Provider만 추가하면 새 DB 확장 가능</span>
+                  </div>
+                </li>
+                <li class="outcome-row">
+                  <strong class="outcome-name">SSH 터널링</strong>
+                  <div class="outcome-detail">
+                    <p>ssh2 기반 원격 접속, 자동 재연결</p>
+                    <span>로컬 → 원격 DB 전환 시 코드 변경 불필요</span>
+                  </div>
+                </li>
+                <li class="outcome-row">
+                  <strong class="outcome-name">통합 테스트</strong>
+                  <div class="outcome-detail">
+                    <p>DB별 통합 테스트 스위트 구축</p>
+                    <span>드라이버 업데이트 시 회귀 방지</span>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <!-- 08 Lessons learned -->
+            <article class="tile tile-lessons reveal" style="--delay: 90ms">
+              <header class="tile-top">
+                <span class="tile-label"><span class="tile-index">08</span>배운 점</span>
+                <span class="tile-chip tile-chip--soft">Retrospective</span>
+              </header>
+              <h4 class="tile-title">
+                Provider Pattern이<br>
+                남긴 두 가지 배움
+              </h4>
+              <ol class="lesson-list">
+                <li>
+                  <span class="lesson-num">01</span>
+                  <p><strong>Provider Pattern</strong>은 외부 의존성이 다양한 상황에서 진짜 빛을 발합니다. DRY 원칙을 지키면서도 DB별 특성을 해치지 않는 것이 핵심입니다.</p>
+                </li>
+                <li>
+                  <span class="lesson-num">02</span>
+                  <p><strong>VS Code Extension API</strong>는 문서화가 오래된 부분이 많아, 공식 예제보다 GitHub의 인기 확장 코드를 참고하는 것이 더 실용적일 때가 많습니다.</p>
+                </li>
+              </ol>
+            </article>
+          </div>
+          </div>
         </article>
       </div>
     </section>
@@ -330,6 +746,21 @@
       };
       onScroll();
       window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Collapsible project cards: collapsed by default, expanded on demand.
+      var toggles = document.querySelectorAll('.case-toggle');
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var isOpen = btn.getAttribute('aria-expanded') === 'true';
+          var next = !isOpen;
+          var study = btn.closest('.case-study');
+          var label = btn.querySelector('.case-toggle-label');
+
+          btn.setAttribute('aria-expanded', String(next));
+          if (study) study.classList.toggle('is-open', next);
+          if (label) label.textContent = next ? '접기' : '자세히 보기';
+        });
+      });
 
       var reveals = document.querySelectorAll('.reveal');
       var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
